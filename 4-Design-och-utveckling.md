@@ -11,3 +11,11 @@ Här beskrivs kod och kodmoduler, förslag på ansvarsområden för utvecklare, 
 - utvecklingsordning av kod och release-plan
 
 ### Ansvarsområden för utvecklare
+
+### Fil-beroenden
+
+### Filkataloger för kod
+
+## Implementation i driftsmiljö
+
+# Driftsanvisningar
